@@ -1,0 +1,40 @@
+# Neural Network Modeling for Time-Series Prediction and Federated Learning Using MATLAB
+
+## Overview
+This project explores neural network architectures and learning algorithms for time-series prediction and distributed model training. The implementations include GMDH-based polynomial networks, multilayer perceptrons (MLPs), radial basis function (RBF) networks, and a federated learning approach involving three local neural networks.
+
+## Features
+
+### 1. ECG Time-Series Prediction
+- ECG dataset preprocessing and normalization.
+- Training and testing data separation.
+- GMDH-based polynomial network implementation.
+- Multilayer perceptron (MLP) architecture.
+- Radial basis function (RBF) network implementation.
+- Network parameter and weight optimization.
+- Training and testing performance evaluation.
+- Mean squared error (MSE) analysis.
+- Regression plots and prediction visualizations.
+
+### 2. Federated Learning
+- Implementation of three local neural networks.
+- Independent training on distributed datasets.
+- Local model parameter updates.
+- Federated weight averaging.
+- Evaluation of training and testing performance.
+- Comparison of local model learning through shared parameters.
+
+## Tools and Methods
+- MATLAB
+- Artificial Neural Networks
+- GMDH Networks
+- Multilayer Perceptrons (MLP)
+- Radial Basis Function (RBF) Networks
+- Federated Learning
+- Time-Series Prediction
+- Gradient-Based Optimization
+
+## Author
+Ali Moradi-Feli
+
+*Academic project*
